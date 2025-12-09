@@ -154,14 +154,3 @@ This project is currently under **active private development**.
 **GitHub:** https://github.com/rchak007
  **Project:** CryptoUSDCCreditCard
  For collaboration or partnership inquiries, please open a GitHub Issue.
-
-------
-
-If you’d like, next I can:
-
-- ✅ Add a **LICENSE** recommendation (MIT vs Apache 2.0)
-- ✅ Create a **.env.example**
-- ✅ Draft your **/legal disclosure templates**
-- ✅ Or help you re-structure the Solana programs folder
-
-If you want, I can also tailor a **leaner README for MVP** or a **more investor-focused version**.
